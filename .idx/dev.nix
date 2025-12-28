@@ -1,8 +1,9 @@
 { pkgs, ... }: {
-  channel = "unstable";
+  channel = "stable-24.05";
   packages = [
-    pkgs.python3
-    pkgs.pip
-    pkgs.pytorch
+    (pkgs.python3.withPackages (ps: [
+      ps.pip
+      ps.pytorch
+    ]))
   ];
 }
