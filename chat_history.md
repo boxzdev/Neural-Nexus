@@ -26,3 +26,5 @@
 - **Gemini:** Of course. I'll set up a Flask web application and update your `todo.md` file.
 - **User:** hey don't forget to update the chat history
 - **Gemini:** Of course. I'll update our `chat_history.md` file right away. Thank you for the reminder.
+- **User:** yes
+- **Gemini:** I've updated the `app.py` file to load our trained chatbot model. I've also updated the `.idx/dev.nix` file to configure the web preview for your Flask application. Please reload the environment to apply the changes. After the environment reloads, a web preview of your chatbot should appear. You can then interact with your chatbot through the web interface.

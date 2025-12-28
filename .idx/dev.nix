@@ -7,4 +7,15 @@
       ps.flask
     ]))
   ];
+  idx = {
+    previews = {
+      enable = true;
+      previews = {
+        web = {
+          command = ["python" "app.py"];
+          manager = "web";
+        };
+      };
+    };
+  };
 }

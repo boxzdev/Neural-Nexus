@@ -9,4 +9,4 @@
 - [ ] Define the reward system.
 - [ ] Train the chatbot with reinforcement learning.
 - [x] Build a simple user interface to interact with the chatbot.
-- [ ] Create a web UI for the chatbot using Flask.
+- [x] Create a web UI for the chatbot using Flask.
