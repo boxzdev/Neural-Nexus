@@ -4,6 +4,7 @@
     (pkgs.python3.withPackages (ps: [
       ps.pip
       ps.pytorch
+      ps.flask
     ]))
   ];
 }
